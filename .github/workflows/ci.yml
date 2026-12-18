@@ -45,7 +45,7 @@ jobs:
         if: always()
         shell: bash
         run: |
-          for file in src/app/admin/settlements/SettlementExceptionDecisionForm.tsx src/server/commerce/webhook.ts tests/e2e/moderation-appeals.spec.ts; do
+          for file in src/app/admin/settlements/SettlementExceptionDecisionForm.tsx src/app/page.tsx src/server/commerce/webhook.ts tests/e2e/moderation-appeals.spec.ts; do
             echo "FORMAT_START:$file"
             pnpm exec prettier "$file"
             echo "FORMAT_END:$file"
