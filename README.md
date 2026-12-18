@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/brand/svg/web-temify-logo-horizontal-on-dark.svg" />
-    <img src="public/brand/svg/web-temify-logo-horizontal.svg" alt="Web-Temify — official logo" width="320" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LloydCoder/web-temify/main/public/brand/svg/web-temify-logo-horizontal-on-dark.svg" />
+    <img src="https://raw.githubusercontent.com/LloydCoder/web-temify/main/public/brand/svg/web-temify-logo-horizontal.svg" alt="Web-Temify — official logo" width="320" />
   </picture>
 </p>
 
