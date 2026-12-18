@@ -17,10 +17,9 @@ const directoryLabels = Object.keys(directoryFilters);
 
 export default function V3DirectoryControls() {
   const [activeDirectory, setActiveDirectory] = useState("All Tools");
-  const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    setHydrated(true);
+    document.querySelector<HTMLElement>(".dir-tabs")?.setAttribute("data-hydrated", "true");
     const root = document.querySelector<HTMLElement>(".v3-app");
     if (!root) return;
 
@@ -45,7 +44,6 @@ export default function V3DirectoryControls() {
       className="dir-tabs reveal"
       role="group"
       aria-label="Filter external tools"
-      data-hydrated={hydrated}
     >
       {directoryLabels.map((label) => (
         <button
