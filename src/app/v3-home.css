@@ -1,12 +1,12 @@
 .v3-app {
-  --bg: #fffbf4bf4;
+  --bg: #fffbf4;
   --ink: #0f0d0a;
   --coral: #ff5733;
   --coral-text: #a83218;
   --yellow: #ffd60a;
   --coral: #ff5733;
   --sun-accent: #ffd60a;
-  --surface: #fffbf48ed;
+  --surface: #fffbf4;
   --muted: #0f0d0a;
   --r: 2px;
   --shadow: 4px 4px 0 var(--ink);
@@ -336,16 +336,16 @@
   margin-left: 0;
 }
 .v3-app .f1 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .f2 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .f3 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .f4 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .trust-text {
   font-size: 0.78rem;
@@ -410,16 +410,16 @@
   min-height: 100px;
 }
 .v3-app .cb-1 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cb-2 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cb-3 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cb-4 {
-  background: #fffbf48f0;
+  background: #fffbf4;
 }
 .v3-app .card-body h4 {
   font-size: 1.1rem;
@@ -561,40 +561,40 @@
   letter-spacing: 0.06em;
 }
 .v3-app .cc-1 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-2 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-3 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-4 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-5 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-6 {
-  background: #fffbf40f5;
+  background: #fffbf4;
 }
 .v3-app .cc-7 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-8 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-9 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-10 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-11 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .cc-12 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 
 .v3-app /* ── TEMPLATES GRID ── */
@@ -1176,7 +1176,7 @@
   align-items: center;
 }
 .v3-app .fv-body {
-  background: #fffbf4bf4;
+  background: #fffbf4;
   padding: 1.5rem;
   min-height: 360px;
   display: grid;
@@ -1383,13 +1383,13 @@
   box-shadow: var(--shadow);
 }
 .v3-app .tc-1 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .tc-2 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .tc-3 {
-  background: #fffbf4bf4;
+  background: #fffbf4;
 }
 .v3-app .testi-stars {
   font-size: 0.8rem;
