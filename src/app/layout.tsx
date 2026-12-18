@@ -19,6 +19,10 @@ export const metadata: Metadata = {
       "Explore verified digital-product releases and the Web-Temify ecosystem roadmap. Planned capabilities are clearly identified.",
   },
   twitter: { card: "summary" },
+  icons: {
+    icon: "/brand/svg/web-temify-favicon.svg",
+    shortcut: "/brand/svg/web-temify-favicon.svg",
+  },
 };
 
 export default function RootLayout({
