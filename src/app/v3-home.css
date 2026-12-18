@@ -4,8 +4,8 @@
   --coral: #ff5733;
   --coral-text: #a83218;
   --yellow: #ffd60a;
-  --sky: #ff5733;
-  --lilac: #ffd60a;
+  --coral: #ff5733;
+  --sun-accent: #ffd60a;
   --surface: #fffbf48ed;
   --muted: #0f0d0a;
   --r: 2px;
@@ -78,12 +78,12 @@
   background: var(--yellow);
   color: var(--ink);
 }
-.v3-app .btn-mint {
+.v3-app .btn-sun {
   background: var(--yellow);
   color: var(--ink);
   border-color: var(--yellow);
 }
-.v3-app .btn-mint:hover {
+.v3-app .btn-sun:hover {
   border-color: var(--ink);
 }
 .v3-app .btn-dark {
@@ -649,9 +649,9 @@
   border-color: var(--yellow);
 }
 .v3-app .badge-web3 {
-  background: var(--sky);
+  background: var(--coral);
   color: var(--ink);
-  border-color: var(--sky);
+  border-color: var(--coral);
 }
 .v3-app .badge-top {
   background: var(--yellow);
@@ -915,7 +915,7 @@
   border-right: none;
 }
 .v3-app .web3-card:hover {
-  background: var(--sky);
+  background: var(--coral);
   color: var(--ink);
 }
 .v3-app .web3-card:hover .web3-desc {
