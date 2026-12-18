@@ -17,6 +17,8 @@ For coral text on cream, use `#A83218` for accessible contrast; do not use `#FF5
 - Full-colour icon: `/brand/svg/web-temify-icon.svg`.
 - Dark-background icon: `/brand/svg/web-temify-icon-on-dark.svg`.
 - Favicon: `/brand/svg/web-temify-favicon.svg`.
+- Monochrome ink icon: `/brand/svg/web-temify-icon-mono-ink.svg`.
+- Monochrome white icon: `/brand/svg/web-temify-icon-mono-white.svg`.
 
 ## Usage requirements
 
