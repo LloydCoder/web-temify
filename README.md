@@ -34,7 +34,7 @@ The homepage presents nine agreed platform areas with explicit capability status
 8. Shared Enterprise Platform — /platform (cross-cutting foundation, not a standalone storefront).
 9. Tech Hub & Advertising Engine — /tech-hub (planned; publishing and monetization workflows not enabled).
 
-The canonical visual/design reference is docs/web-temify-v3.html. The homepage is implemented as native Next.js/React markup; the public HTML copy is retained as a design/legacy reference, not embedded by the homepage. These UI disclosures are not proof of production readiness. Phase 4D2/Phase 5 provider, financial, legal, security, staffing and operational gates remain independent launch requirements.
+The canonical visual/design reference is docs/web-temify-v3.html. Official logo artwork, favicon, colour values and usage rules are documented in [docs/brand/README.md](docs/brand/README.md); production UI must use the original assets in `public/brand/svg/`. The homepage is implemented as native Next.js/React markup; the public HTML copy is retained as a design/legacy reference, not embedded by the homepage. These UI disclosures are not proof of production readiness. Phase 4D2/Phase 5 provider, financial, legal, security, staffing and operational gates remain independent launch requirements.
 
 ## Canonical technology stack
 
