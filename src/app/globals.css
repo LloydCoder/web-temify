@@ -481,10 +481,10 @@ a {
   font-size: 0.875rem;
 }
 .admin-review-feedback[data-kind="error"] {
-  color: #a32d1b;
+  color: #a83218;
 }
 .admin-review-feedback[data-kind="success"] {
-  color: #17623a;
+  color: #0f0d0a;
 }
 
 .admin-audit-nav {
