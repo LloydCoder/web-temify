@@ -43,15 +43,6 @@ jobs:
         run: pnpm lint
       - name: Formatting check
         run: pnpm format:check
-      - name: Print Prettier output for formatting diagnostics
-        if: always()
-        shell: bash
-        run: |
-          for file in src/components/v3-ai-builder-preview.tsx src/components/v3-directory-controls.tsx tests/e2e/admin-access.spec.ts tests/e2e/homepage.spec.ts; do
-            echo "FORMAT_START:$file"
-            pnpm exec prettier "$file"
-            echo "FORMAT_END:$file"
-          done
       - name: Install Supabase CLI
         id: supabase-cli
         uses: supabase/setup-cli@689adcfb80d947100a1eab127289b97d1fb07b13 # v3
