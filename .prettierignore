@@ -11,3 +11,6 @@ yarn.lock
 
 # Standalone canonical-design-derived runtime asset; validated through Playwright rather than reflowed.
 public/web-temify-v3.html
+
+# Canonical legacy design reference; preserve its original source formatting.
+docs/web-temify-v3.html
