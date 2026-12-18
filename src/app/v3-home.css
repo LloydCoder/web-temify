@@ -1725,7 +1725,7 @@
 }
 
 .v3-app /* ── ANIMATIONS ── */
-      @keyframes slideDown {
+@keyframes slideDown {
   from {
     opacity: 0;
     transform: translateY(-12px);
