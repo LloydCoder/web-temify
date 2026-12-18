@@ -1,7 +1,10 @@
 # Web-Temify
 
 <p align="center">
-  <img src="public/brand/svg/web-temify-logo-horizontal.svg" alt="Web-Temify — official logo" width="320" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/brand/svg/web-temify-logo-horizontal-on-dark.svg" />
+    <img src="public/brand/svg/web-temify-logo-horizontal.svg" alt="Web-Temify — official logo" width="320" />
+  </picture>
 </p>
 
 **From idea to deployable web product in hours.**
