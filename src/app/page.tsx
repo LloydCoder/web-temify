@@ -1294,7 +1294,10 @@ export default function HomePage() {
                 published after real transactions and consent.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#fffbf4bf4" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf4" }}
+                >
                   👨🏾
                 </div>
                 <div>
@@ -1312,7 +1315,10 @@ export default function HomePage() {
                 permissions, tests, and rollback guidance before publication.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#fffbf4bf4" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf4" }}
+                >
                   👩🏾
                 </div>
                 <div>
@@ -1331,7 +1337,10 @@ export default function HomePage() {
                 implied.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#fffbf4bf4" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf4" }}
+                >
                   👨🏾
                 </div>
                 <div>
