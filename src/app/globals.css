@@ -7,7 +7,6 @@
   --card: #fff8ed;
   --coral: #ff5733;
   --yellow: #ffd60a;
-  --mint: #00c48c;
   --muted: #6b6559;
   --border: #0f0d0a;
 }
@@ -17,7 +16,6 @@
   --color-card: var(--card);
   --color-coral: var(--coral);
   --color-sunshine: var(--yellow);
-  --color-mint: var(--mint);
   --font-sans: "Cabinet Grotesk", sans-serif;
 }
 * {
