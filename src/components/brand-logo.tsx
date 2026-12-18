@@ -9,7 +9,7 @@ type BrandLogoProps = {
 };
 
 export default function BrandLogo({
-  href: Route = "/" as Route,
+  href = "/" as Route,
   label = "Web-Temify home",
   width = 183,
 }: BrandLogoProps) {
