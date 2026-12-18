@@ -58,6 +58,11 @@ a {
   letter-spacing: -0.07em;
   text-decoration: none;
 }
+.wordmark img {
+  display: block;
+  width: clamp(132px, 15vw, 183px);
+  height: auto;
+}
 .wordmark-dot {
   color: var(--coral);
 }
