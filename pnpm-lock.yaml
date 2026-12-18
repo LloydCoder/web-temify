@@ -96,9 +96,12 @@ importers:
       typescript:
         specifier: 6.0.3
         version: 6.0.3
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)
       vitest:
         specifier: 5.0.4
-        version: 5.0.4(@types/node@22.18.6)(vite@7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))
+        version: 5.0.4(@types/node@22.18.6)(vite@7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))
 
   packages/domain-contracts:
     dependencies:
@@ -2491,8 +2494,8 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3481,14 +3484,14 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
-  '@vitest/mocker@5.0.4(vite@7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))':
+  '@vitest/mocker@5.0.4(vite@7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.4
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)
+      vite: 7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)
 
   '@vitest/spy@5.0.4': {}
 
@@ -5098,7 +5101,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite@7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0):
+  vite@7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -5112,10 +5115,10 @@ snapshots:
       jiti: 2.7.0
       lightningcss: 1.32.0
 
-  vitest@5.0.4(@types/node@22.18.6)(vite@7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)):
+  vitest@5.0.4(@types/node@22.18.6)(vite@7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.4(vite@7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))
+      '@vitest/mocker': 5.0.4(vite@7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -5126,7 +5129,7 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 7.3.7(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)
+      vite: 7.3.8(@types/node@22.18.6)(jiti@2.7.0)(lightningcss@1.32.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 22.18.6
