@@ -53,6 +53,7 @@
     "turbo": "2.11.8",
     "typescript": "6.0.3",
     "vitest": "5.0.4",
-    "braces": "3.0.3"
+    "braces": "3.0.3",
+    "vite": "7.3.8"
   }
 }
