@@ -6,11 +6,12 @@ import { useEffect, useRef, useState } from "react";
 
 export default function V3Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [hydrated, setHydrated] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    setHydrated(true);
+    document
+      .querySelector<HTMLButtonElement>(".mobile-menu-toggle")
+      ?.setAttribute("data-hydrated", "true");
   }, []);
 
   useEffect(() => {
@@ -45,7 +46,6 @@ export default function V3Navigation() {
         aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"}
         aria-controls="primary-navigation"
         aria-expanded={mobileMenuOpen}
-        data-hydrated={hydrated}
         onClick={() => setMobileMenuOpen((open) => !open)}
       >
         <span />
