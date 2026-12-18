@@ -15,9 +15,9 @@
         --ink: #0f0d0a;
         --coral: #ff5733;
         --yellow: #ffd60a;
-        --mint: #ffd60a;
-        --sky: #ff5733;
-        --lilac: #ffd60a;
+        --sun: #ffd60a;
+        --coral: #ff5733;
+        --sun-accent: #ffd60a;
         --surface: #fffbf48ed;
         --muted: #0f0d0a;
         --r: 2px;
@@ -90,12 +90,12 @@
         background: var(--yellow);
         color: var(--ink);
       }
-      .btn-mint {
-        background: var(--mint);
+      .btn-sun {
+        background: var(--sun);
         color: #fffbf4;
-        border-color: var(--mint);
+        border-color: var(--sun);
       }
-      .btn-mint:hover {
+      .btn-sun:hover {
         border-color: var(--ink);
       }
       .btn-dark {
@@ -171,6 +171,7 @@
         align-items: center;
         gap: 0.3rem;
       }
+      .logo img { display: block; width: 183px; height: auto; }
       .logo-dot {
         width: 10px;
         height: 10px;
@@ -254,7 +255,7 @@
       .shape-2 {
         width: 250px;
         height: 250px;
-        background: var(--mint);
+        background: var(--sun);
         bottom: 40px;
         left: -80px;
         opacity: 0.3;
@@ -652,14 +653,14 @@
         border-color: var(--coral);
       }
       .badge-new {
-        background: var(--mint);
+        background: var(--sun);
         color: #fffbf4;
-        border-color: var(--mint);
+        border-color: var(--sun);
       }
       .badge-web3 {
-        background: var(--sky);
+        background: var(--coral);
         color: #fffbf4;
-        border-color: var(--sky);
+        border-color: var(--coral);
       }
       .badge-top {
         background: var(--yellow);
@@ -919,7 +920,7 @@
         border-right: none;
       }
       .web3-card:hover {
-        background: var(--sky);
+        background: var(--coral);
         color: #fffbf4;
       }
       .web3-card:hover .web3-desc {
@@ -1514,7 +1515,7 @@
         width: 18px;
         height: 18px;
         border-radius: 50%;
-        background: var(--mint);
+        background: var(--sun);
         border: 1.5px solid var(--ink);
         display: flex;
         align-items: center;
