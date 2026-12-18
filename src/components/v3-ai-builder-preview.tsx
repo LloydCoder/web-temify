@@ -5,7 +5,9 @@ import V3PromptChips from "@/components/v3-prompt-chips";
 
 export default function V3AiBuilderPreview() {
   useEffect(() => {
-    document.querySelector<HTMLElement>(".ai-box")?.setAttribute("data-hydrated", "true");
+    document
+      .querySelector<HTMLElement>(".ai-box")
+      ?.setAttribute("data-hydrated", "true");
   }, []);
   const [description, setDescription] = useState("");
   return (
