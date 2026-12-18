@@ -4,7 +4,6 @@
   --coral: #ff5733;
   --coral-text: #a83218;
   --yellow: #ffd60a;
-  --mint: #00c48c;
   --sky: #4f8ef7;
   --lilac: #c084fc;
   --surface: #fff8ed;
@@ -80,9 +79,9 @@
   color: var(--ink);
 }
 .v3-app .btn-mint {
-  background: var(--mint);
+  background: var(--yellow);
   color: var(--ink);
-  border-color: var(--mint);
+  border-color: var(--yellow);
 }
 .v3-app .btn-mint:hover {
   border-color: var(--ink);
@@ -151,6 +150,8 @@
   animation: slideDown 0.5s ease both;
 }
 .v3-app .logo {
+  flex: 0 0 auto;
+  min-width: 0;
   font-size: 1.4rem;
   font-weight: 900;
   letter-spacing: -0.02em;
@@ -160,13 +161,12 @@
   align-items: center;
   gap: 0.3rem;
 }
-.v3-app .logo-dot {
-  width: 10px;
-  height: 10px;
-  background: var(--coral);
-  border-radius: 50%;
-  display: inline-block;
-  animation: blink 2s ease-in-out infinite;
+.v3-app .logo img {
+  display: block;
+  width: clamp(132px, 15vw, 183px);
+  height: auto;
+  max-height: 42px;
+  object-fit: contain;
 }
 @keyframes blink {
   0%,
@@ -245,7 +245,7 @@
 .v3-app .shape-2 {
   width: 250px;
   height: 250px;
-  background: var(--mint);
+  background: var(--yellow);
   bottom: 40px;
   left: -80px;
   opacity: 0.3;
@@ -644,9 +644,9 @@
   border-color: var(--coral);
 }
 .v3-app .badge-new {
-  background: var(--mint);
+  background: var(--yellow);
   color: var(--ink);
-  border-color: var(--mint);
+  border-color: var(--yellow);
 }
 .v3-app .badge-web3 {
   background: var(--sky);
@@ -1510,7 +1510,7 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: var(--mint);
+  background: var(--yellow);
   border: 1.5px solid var(--ink);
   display: flex;
   align-items: center;
