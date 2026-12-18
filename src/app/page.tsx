@@ -1772,8 +1772,14 @@ export default function HomePage() {
 
       <footer>
         <div className="footer-brand">
-          <Link href="/" className="logo">
-            Web-Temify <span className="logo-dot"></span>
+          <Link href="/" className="logo" aria-label="Web-Temify home">
+            <Image
+              src="/brand/svg/web-temify-logo-horizontal.svg"
+              alt="Web-Temify"
+              width={183}
+              height={40}
+              unoptimized
+            />
           </Link>
           <p>
             A planned global marketplace for templates, scripts, Web3 kits, and
