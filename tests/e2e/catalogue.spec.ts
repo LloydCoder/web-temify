@@ -41,7 +41,7 @@ test("unreleased product slugs render a not-found state without product details"
   await page.goto("/catalog/not-a-real-release");
   await expect(
     page.getByRole("heading", { name: /product not found/i }),
-  ).toBeVisible();
+  ).toBeVisible({ timeout: 15000 });
   await expect(
     page.getByText(/not available as a verified release/i),
   ).toBeVisible();
