@@ -1724,7 +1724,7 @@
   border-color: var(--coral);
 }
 
-.v3-app /* ── ANIMATIONS ── */
+/* ── ANIMATIONS ── */
 @keyframes slideDown {
   from {
     opacity: 0;
