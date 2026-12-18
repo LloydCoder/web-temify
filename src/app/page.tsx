@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import "./v3-home.css";
 import V3Navigation from "@/components/v3-navigation";
