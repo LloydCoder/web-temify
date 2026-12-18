@@ -4,10 +4,10 @@
 :root {
   --background: #fffbf4;
   --foreground: #0f0d0a;
-  --card: #fff8ed;
+  --card: #fffbf4;
   --coral: #ff5733;
   --yellow: #ffd60a;
-  --muted: #6b6559;
+  --muted: #0f0d0a;
   --border: #0f0d0a;
 }
 @theme inline {
@@ -34,7 +34,7 @@ a {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid #2358c4;
+  outline: 3px solid #a83218;
   outline-offset: 3px;
 }
 ::selection {
