@@ -87,7 +87,7 @@ export default function HomePage() {
                     style={{ background: "#0f0d0a22", width: "90%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#fffbf4bf4" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Fintech · Preview
                 </span>
               </div>
@@ -111,7 +111,7 @@ export default function HomePage() {
                     style={{ background: "#ff5733", width: "60%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#fffbf4bf4" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Web3 · Preview
                 </span>
               </div>
@@ -138,7 +138,7 @@ export default function HomePage() {
                     style={{ background: "#ffd60a", width: "50%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#fffbf4bf4" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Script · Preview
                 </span>
               </div>
@@ -300,7 +300,7 @@ export default function HomePage() {
           </div>
           <div className="templates-grid reveal">
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-hot">Preview</span>🏦
               </div>
               <div className="tpl-body">
@@ -315,7 +315,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-web3">Web3</span>⛓️
               </div>
               <div className="tpl-body">
@@ -330,7 +330,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-new">Preview</span>🚚
               </div>
               <div className="tpl-body">
@@ -345,7 +345,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-hot">Preview</span>💱
               </div>
               <div className="tpl-body">
@@ -360,7 +360,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-new">Preview</span>🏘️
               </div>
               <div className="tpl-body">
@@ -375,7 +375,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fffbf4bf4" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-top">Preview</span>💰
               </div>
               <div className="tpl-body">
@@ -1296,7 +1296,7 @@ export default function HomePage() {
               <div className="testi-author">
                 <div
                   className="testi-avatar"
-                  style={{ background: "#fffbf4bf4" }}
+                  style={{ background: "#fffbf4bf" }}
                 >
                   👨🏾
                 </div>
@@ -1317,7 +1317,7 @@ export default function HomePage() {
               <div className="testi-author">
                 <div
                   className="testi-avatar"
-                  style={{ background: "#fffbf4bf4" }}
+                  style={{ background: "#fffbf4bf" }}
                 >
                   👩🏾
                 </div>
@@ -1339,7 +1339,7 @@ export default function HomePage() {
               <div className="testi-author">
                 <div
                   className="testi-avatar"
-                  style={{ background: "#fffbf4bf4" }}
+                  style={{ background: "#fffbf4bf" }}
                 >
                   👨🏾
                 </div>
