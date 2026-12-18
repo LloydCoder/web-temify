@@ -2,18 +2,16 @@ import Image from "next/image";
 import Link from "next/link";
 
 type BrandLogoProps = {
-  href?: string;
   label?: string;
   width?: number;
 };
 
 export default function BrandLogo({
-  href = "/",
   label = "Web-Temify home",
   width = 183,
 }: BrandLogoProps) {
   return (
-    <Link className="wordmark" href={href} aria-label={label}>
+    <Link className="wordmark" href="/" aria-label={label}>
       <Image
         src="/brand/svg/web-temify-logo-horizontal.svg"
         alt="Web-Temify"
