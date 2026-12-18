@@ -41,16 +41,6 @@ jobs:
         run: pnpm typecheck
       - name: Lint
         run: pnpm lint
-      - name: Print Prettier output for formatting diagnostics
-        if: always()
-        shell: bash
-        run: |
-          echo "FORMAT_START:src/app/admin/settlements/SettlementExceptionDecisionForm.tsx"
-          pnpm exec prettier src/app/admin/settlements/SettlementExceptionDecisionForm.tsx
-          echo "FORMAT_END:src/app/admin/settlements/SettlementExceptionDecisionForm.tsx"
-          echo "FORMAT_START:tests/e2e/moderation-appeals.spec.ts"
-          pnpm exec prettier tests/e2e/moderation-appeals.spec.ts
-          echo "FORMAT_END:tests/e2e/moderation-appeals.spec.ts"
       - name: Formatting check
         run: pnpm format:check
       - name: Install Supabase CLI
