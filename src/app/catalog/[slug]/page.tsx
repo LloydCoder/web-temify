@@ -1,6 +1,7 @@
 import { cache } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/brand-logo";
 import { notFound } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { ReportListingForm } from "../ReportListingForm";
@@ -89,12 +90,7 @@ export default async function ProductDetailPage({
   return (
     <main className="page-shell catalog-shell">
       <header className="site-header">
-        <Link className="wordmark" href="/" aria-label="Web-Temify home">
-          Web-Temify
-          <span className="wordmark-dot" aria-hidden="true">
-            .
-          </span>
-        </Link>
+        <BrandLogo />
         <Link className="button button-secondary" href="/catalog">
           Back to catalogue
         </Link>

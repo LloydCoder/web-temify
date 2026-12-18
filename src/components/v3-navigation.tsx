@@ -1,11 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 export default function V3Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    document
+      .querySelector<HTMLButtonElement>(".mobile-menu-toggle")
+      ?.setAttribute("data-hydrated", "true");
+  }, []);
 
   useEffect(() => {
     if (!mobileMenuOpen) return;
@@ -22,8 +29,15 @@ export default function V3Navigation() {
 
   return (
     <nav aria-label="Primary navigation">
-      <Link href="/" className="logo">
-        Web-Temify <span className="logo-dot"></span>
+      <Link href="/" className="logo" aria-label="Web-Temify home">
+        <Image
+          src="/brand/svg/web-temify-logo-horizontal.svg"
+          alt="Web-Temify"
+          width={183}
+          height={40}
+          priority
+          unoptimized
+        />
       </Link>
       <button
         ref={toggleRef}

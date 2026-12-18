@@ -1,9 +1,39 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
+
+async function gotoHomepage(page: Page) {
+  page.on("pageerror", (error) => console.error("E2E_PAGE_ERROR", error.stack));
+  page.on("console", (message) => {
+    if (message.type() === "error") {
+      console.error("E2E_CONSOLE_ERROR", message.text());
+    }
+  });
+  await page.goto("/");
+  await expect(page.locator(".v3-app")).toHaveAttribute(
+    "data-hydrated",
+    "true",
+    { timeout: 15000 },
+  );
+  await expect(page.locator(".mobile-menu-toggle")).toHaveAttribute(
+    "data-hydrated",
+    "true",
+    { timeout: 15000 },
+  );
+  await expect(page.locator(".dir-tabs")).toHaveAttribute(
+    "data-hydrated",
+    "true",
+    { timeout: 15000 },
+  );
+  await expect(page.locator(".ai-box")).toHaveAttribute(
+    "data-hydrated",
+    "true",
+    { timeout: 15000 },
+  );
+}
 
 test("homepage renders the V3 experience as native Next.js content", async ({
   page,
 }) => {
-  await page.goto("/");
+  await gotoHomepage(page);
   await expect(
     page.getByRole("main", { name: /web-temify marketplace preview/i }),
   ).toBeVisible();
@@ -100,7 +130,7 @@ test("homepage has no horizontal overflow on mobile or desktop", async ({
     { width: 1440, height: 900 },
   ]) {
     await page.setViewportSize(viewport);
-    await page.goto("/");
+    await gotoHomepage(page);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth,
@@ -114,7 +144,7 @@ test("homepage has no horizontal overflow on mobile or desktop", async ({
 
 test("mobile navigation opens and closes accessibly", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await gotoHomepage(page);
   const toggle = page.getByRole("button", { name: /navigation/i });
   const navigation = page.locator("#primary-navigation");
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
@@ -137,7 +167,7 @@ test("mobile navigation closes on Escape and restores focus to the toggle", asyn
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await gotoHomepage(page);
   const toggle = page.getByRole("button", { name: /navigation/i });
   await toggle.click();
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
@@ -149,7 +179,7 @@ test("mobile navigation closes on Escape and restores focus to the toggle", asyn
 test("directory tabs filter the visible external tool cards", async ({
   page,
 }) => {
-  await page.goto("/");
+  await gotoHomepage(page);
   const cards = page.locator(".dir-card");
   const allCount = await cards.count();
   expect(allCount).toBeGreaterThan(0);
@@ -178,7 +208,7 @@ test("directory tabs filter the visible external tool cards", async ({
 test("No-Code and Freelancer Resources directory filters return matching tools", async ({
   page,
 }) => {
-  await page.goto("/");
+  await gotoHomepage(page);
   const cards = page.locator(".dir-card");
   const visibleCardCount = () =>
     cards.evaluateAll(
@@ -193,7 +223,7 @@ test("No-Code and Freelancer Resources directory filters return matching tools",
 test("native AI prompt buttons populate the planned builder input without implying generation is live", async ({
   page,
 }) => {
-  await page.goto("/");
+  await gotoHomepage(page);
   const input = page.locator(".ai-input");
   await page
     .getByRole("button", { name: /use logistics company prompt/i })
@@ -205,7 +235,7 @@ test("native AI prompt buttons populate the planned builder input without implyi
 test("robots and sitemap use the configured canonical origin", async ({
   page,
 }) => {
-  await page.goto("/");
+  await gotoHomepage(page);
   const requestOrigin = new URL(page.url()).origin;
   const canonicalOrigin = requestOrigin;
   const sitemapResponse = await page.request.get(
@@ -251,7 +281,7 @@ test("header and hero respond correctly across desktop and mobile layouts", asyn
   const heroVisual = page.locator(".hero-right");
 
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await gotoHomepage(page);
   await expect(navigation).toBeVisible();
   await expect(toggle).toBeVisible();
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
@@ -278,7 +308,7 @@ test("mobile header opens, closes with Escape, and restores focus", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 320, height: 800 });
-  await page.goto("/");
+  await gotoHomepage(page);
   const toggle = page.getByRole("button", { name: "Open navigation" });
   await expect(toggle).toBeVisible();
   await toggle.click();
@@ -306,7 +336,7 @@ test("hero preview cards remain visible on tablet and mobile", async ({
     { width: 1024, height: 900 },
   ]) {
     await page.setViewportSize(viewport);
-    await page.goto("/");
+    await gotoHomepage(page);
     await expect(page.locator(".hero")).toBeVisible();
     await expect(page.locator(".hero-right .preview-card")).toHaveCount(3);
     await expect(
@@ -325,7 +355,7 @@ test("mobile navigation keeps visual and keyboard focus order aligned", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await gotoHomepage(page);
   await page.getByRole("button", { name: "Open navigation" }).click();
   const navigation = page.locator("#primary-navigation");
   const lastNavLink = navigation.getByRole("link", {

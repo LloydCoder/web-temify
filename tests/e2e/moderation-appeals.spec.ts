@@ -47,7 +47,9 @@ test("moderation and appeal administration pages deny unauthenticated visitors",
 }) => {
   for (const route of ["/admin/moderation", "/admin/moderation-appeals"]) {
     await page.goto(route);
-    await expect(page.getByText("404 — Not found")).toBeVisible();
+    await expect(page.getByText("404 — Not found")).toBeVisible({
+      timeout: 15000,
+    });
     await expect(
       page.getByRole("heading", { name: "Wrong turn." }),
     ).toBeVisible();

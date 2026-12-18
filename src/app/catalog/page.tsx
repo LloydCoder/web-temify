@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/brand-logo";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
@@ -73,12 +74,7 @@ export default async function CataloguePage({
   return (
     <main className="page-shell catalog-shell">
       <header className="site-header">
-        <Link className="wordmark" href="/" aria-label="Web-Temify home">
-          Web-Temify
-          <span className="wordmark-dot" aria-hidden="true">
-            .
-          </span>
-        </Link>
+        <BrandLogo />
         <Link className="button button-secondary" href="/">
           Home
         </Link>

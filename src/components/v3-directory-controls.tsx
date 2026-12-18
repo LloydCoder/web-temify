@@ -19,6 +19,9 @@ export default function V3DirectoryControls() {
   const [activeDirectory, setActiveDirectory] = useState("All Tools");
 
   useEffect(() => {
+    document
+      .querySelector<HTMLElement>(".dir-tabs")
+      ?.setAttribute("data-hydrated", "true");
     const root = document.querySelector<HTMLElement>(".v3-app");
     if (!root) return;
 

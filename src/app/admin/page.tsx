@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/brand-logo";
 import { notFound } from "next/navigation";
 import { getAdminContext } from "@/server/admin/authorization";
 
@@ -78,12 +79,7 @@ export default async function AdminOperationsPage() {
   return (
     <main className="page-shell catalog-shell">
       <header className="site-header">
-        <Link className="wordmark" href="/" aria-label="Web-Temify home">
-          Web-Temify
-          <span className="wordmark-dot" aria-hidden="true">
-            .
-          </span>
-        </Link>
+        <BrandLogo />
         <nav className="admin-audit-nav" aria-label="Admin navigation">
           <Link className="button button-secondary" href="/admin/reviews">
             Rights review

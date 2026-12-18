@@ -1,5 +1,12 @@
 # Web-Temify
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LloydCoder/web-temify/chore/official-brand-identity-2026-12-18/public/brand/svg/web-temify-logo-horizontal-on-dark.svg" />
+    <img src="https://raw.githubusercontent.com/LloydCoder/web-temify/chore/official-brand-identity-2026-12-18/public/brand/svg/web-temify-logo-horizontal.svg" alt="Web-Temify — official logo" width="320" />
+  </picture>
+</p>
+
 **From idea to deployable web product in hours.**
 
 Web-Temify is a planned global-first digital-product marketplace and product factory.
@@ -34,7 +41,7 @@ The homepage presents nine agreed platform areas with explicit capability status
 8. Shared Enterprise Platform — /platform (cross-cutting foundation, not a standalone storefront).
 9. Tech Hub & Advertising Engine — /tech-hub (planned; publishing and monetization workflows not enabled).
 
-The canonical visual/design reference is docs/web-temify-v3.html. The homepage is implemented as native Next.js/React markup; the public HTML copy is retained as a design/legacy reference, not embedded by the homepage. These UI disclosures are not proof of production readiness. Phase 4D2/Phase 5 provider, financial, legal, security, staffing and operational gates remain independent launch requirements.
+The canonical visual/design reference is docs/web-temify-v3.html. The official logo artwork, favicon, palette, accessibility contrast rule, spacing and sizing requirements are documented in [docs/brand/README.md](docs/brand/README.md); production UI must use the original assets in `public/brand/svg/`. The homepage is implemented as native Next.js/React markup; the public HTML copy is retained as a design/legacy reference, not embedded by the homepage. These UI disclosures are not proof of production readiness. Phase 4D2/Phase 5 provider, financial, legal, security, staffing and operational gates remain independent launch requirements.
 
 ## Canonical technology stack
 

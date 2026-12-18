@@ -6,6 +6,7 @@ export default function V3HomepageInteractions() {
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".v3-app");
     if (!root) return;
+    root.dataset.hydrated = "true";
 
     const revealItems = root.querySelectorAll<HTMLElement>(".reveal");
     if (

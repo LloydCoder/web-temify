@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/brand-logo";
 import type { UrlObject } from "url";
 import { notFound } from "next/navigation";
 import { z } from "zod";
@@ -137,16 +138,7 @@ export default async function AdminSettlementExceptionsPage({
   return (
     <main className="page-shell catalog-shell">
       <header className="site-header">
-        <Link
-          className="wordmark"
-          href="/admin"
-          aria-label="Admin operations home"
-        >
-          Web-Temify
-          <span className="wordmark-dot" aria-hidden="true">
-            .
-          </span>
-        </Link>
+        <BrandLogo href="/admin" label="Admin operations home" />
         <nav className="admin-audit-nav" aria-label="Admin navigation">
           <Link className="button button-secondary" href="/admin">
             Operations overview

@@ -4,11 +4,10 @@
 :root {
   --background: #fffbf4;
   --foreground: #0f0d0a;
-  --card: #fff8ed;
+  --card: #fffbf4;
   --coral: #ff5733;
   --yellow: #ffd60a;
-  --mint: #00c48c;
-  --muted: #6b6559;
+  --muted: #0f0d0a;
   --border: #0f0d0a;
 }
 @theme inline {
@@ -17,7 +16,6 @@
   --color-card: var(--card);
   --color-coral: var(--coral);
   --color-sunshine: var(--yellow);
-  --color-mint: var(--mint);
   --font-sans: "Cabinet Grotesk", sans-serif;
 }
 * {
@@ -36,7 +34,7 @@ a {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid #2358c4;
+  outline: 3px solid #a83218;
   outline-offset: 3px;
 }
 ::selection {
@@ -59,6 +57,11 @@ a {
   font-weight: 950;
   letter-spacing: -0.07em;
   text-decoration: none;
+}
+.wordmark img {
+  display: block;
+  width: clamp(132px, 15vw, 183px);
+  height: auto;
 }
 .wordmark-dot {
   color: var(--coral);
@@ -483,10 +486,10 @@ a {
   font-size: 0.875rem;
 }
 .admin-review-feedback[data-kind="error"] {
-  color: #a32d1b;
+  color: #a83218;
 }
 .admin-review-feedback[data-kind="success"] {
-  color: #17623a;
+  color: #0f0d0a;
 }
 
 .admin-audit-nav {

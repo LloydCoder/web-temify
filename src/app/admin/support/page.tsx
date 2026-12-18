@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import BrandLogo from "@/components/brand-logo";
 import { getAdminContext } from "@/server/admin/authorization";
 import { SupportCaseActionForm } from "./SupportCaseActionForm";
 
@@ -32,6 +33,7 @@ export default async function AdminSupportPage() {
   return (
     <main className="mx-auto w-full max-w-6xl space-y-6 px-4 py-10">
       <header className="space-y-2">
+        <BrandLogo href="/admin" label="Admin operations home" />
         <p className="text-sm text-muted-foreground">Operations · Phase 5D</p>
         <h1 className="text-3xl font-semibold tracking-tight">
           Support case queue

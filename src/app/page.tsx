@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import "./v3-home.css";
 import V3Navigation from "@/components/v3-navigation";
@@ -86,7 +87,7 @@ export default function HomePage() {
                     style={{ background: "#0f0d0a22", width: "90%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#fff5f0" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Fintech · Preview
                 </span>
               </div>
@@ -103,14 +104,14 @@ export default function HomePage() {
                 <div style={{ marginTop: "0.8rem" }}>
                   <div
                     className="mock-block"
-                    style={{ background: "#4f8ef733" }}
+                    style={{ background: "#ff573344" }}
                   ></div>
                   <div
                     className="mock-bar"
-                    style={{ background: "#4f8ef7", width: "60%" }}
+                    style={{ background: "#ff5733", width: "60%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#f0f8ff" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Web3 · Preview
                 </span>
               </div>
@@ -130,14 +131,14 @@ export default function HomePage() {
                 <div style={{ marginTop: "0.8rem" }}>
                   <div
                     className="mock-block"
-                    style={{ background: "#c084fc44" }}
+                    style={{ background: "#ffd60a55" }}
                   ></div>
                   <div
                     className="mock-bar"
-                    style={{ background: "#c084fc", width: "50%" }}
+                    style={{ background: "#ffd60a", width: "50%" }}
                   ></div>
                 </div>
-                <span className="card-tag" style={{ background: "#f5f0ff" }}>
+                <span className="card-tag" style={{ background: "#fffbf4bf" }}>
                   Script · Preview
                 </span>
               </div>
@@ -299,7 +300,7 @@ export default function HomePage() {
           </div>
           <div className="templates-grid reveal">
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fff5f0" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-hot">Preview</span>🏦
               </div>
               <div className="tpl-body">
@@ -314,7 +315,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#f0f8ff" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-web3">Web3</span>⛓️
               </div>
               <div className="tpl-body">
@@ -329,7 +330,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fff8e1" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-new">Preview</span>🚚
               </div>
               <div className="tpl-body">
@@ -344,7 +345,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#f5f0ff" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-hot">Preview</span>💱
               </div>
               <div className="tpl-body">
@@ -359,7 +360,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#f0fff8" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-new">Preview</span>🏘️
               </div>
               <div className="tpl-body">
@@ -374,7 +375,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="tpl-card">
-              <div className="tpl-preview" style={{ background: "#fff5f0" }}>
+              <div className="tpl-preview" style={{ background: "#fffbf4bf" }}>
                 <span className="tpl-badge badge-top">Preview</span>💰
               </div>
               <div className="tpl-body">
@@ -987,7 +988,7 @@ export default function HomePage() {
                   <div
                     className="mt-hero"
                     style={{
-                      background: "linear-gradient(135deg, #4f8ef7, #c084fc)",
+                      background: "linear-gradient(135deg, #ff5733, #ffd60a)",
                     }}
                   >
                     <span style={{ fontSize: "1.4rem" }}>⛓️</span>
@@ -995,7 +996,7 @@ export default function HomePage() {
                   <div className="mt-body">
                     <div
                       className="mt-line"
-                      style={{ background: "#4f8ef7", width: "70%" }}
+                      style={{ background: "#ff5733", width: "70%" }}
                     ></div>
                     <div
                       className="mt-line"
@@ -1008,7 +1009,7 @@ export default function HomePage() {
                   <div
                     className="mt-hero"
                     style={{
-                      background: "linear-gradient(135deg, #00c48c, #ffd60a)",
+                      background: "linear-gradient(135deg, #ffd60a, #ffd60a)",
                     }}
                   >
                     <span style={{ fontSize: "1.4rem" }}>🚚</span>
@@ -1016,7 +1017,7 @@ export default function HomePage() {
                   <div className="mt-body">
                     <div
                       className="mt-line"
-                      style={{ background: "#00c48c", width: "65%" }}
+                      style={{ background: "#ffd60a", width: "65%" }}
                     ></div>
                     <div
                       className="mt-line"
@@ -1293,7 +1294,10 @@ export default function HomePage() {
                 published after real transactions and consent.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#ffd6c0" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf" }}
+                >
                   👨🏾
                 </div>
                 <div>
@@ -1311,7 +1315,10 @@ export default function HomePage() {
                 permissions, tests, and rollback guidance before publication.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#c8f0e0" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf" }}
+                >
                   👩🏾
                 </div>
                 <div>
@@ -1330,7 +1337,10 @@ export default function HomePage() {
                 implied.”
               </p>
               <div className="testi-author">
-                <div className="testi-avatar" style={{ background: "#fef9c3" }}>
+                <div
+                  className="testi-avatar"
+                  style={{ background: "#fffbf4bf" }}
+                >
                   👨🏾
                 </div>
                 <div>
@@ -1771,8 +1781,14 @@ export default function HomePage() {
 
       <footer>
         <div className="footer-brand">
-          <Link href="/" className="logo">
-            Web-Temify <span className="logo-dot"></span>
+          <Link href="/" className="logo" aria-label="Web-Temify home">
+            <Image
+              src="/brand/svg/web-temify-logo-horizontal.svg"
+              alt="Web-Temify"
+              width={183}
+              height={40}
+              unoptimized
+            />
           </Link>
           <p>
             A planned global marketplace for templates, scripts, Web3 kits, and

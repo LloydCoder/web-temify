@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/brand-logo";
 import { notFound } from "next/navigation";
 import { getAdminContext } from "@/server/admin/authorization";
 import { ReviewActionForm } from "./ReviewActionForm";
@@ -35,16 +36,7 @@ export default async function AdminRightsReviewPage() {
   return (
     <main className="page-shell catalog-shell">
       <header className="site-header">
-        <Link
-          className="wordmark"
-          href="/admin"
-          aria-label="Admin operations home"
-        >
-          Web-Temify
-          <span className="wordmark-dot" aria-hidden="true">
-            .
-          </span>
-        </Link>
+        <BrandLogo href="/admin" label="Admin operations home" />
         <Link className="button button-secondary" href="/admin">
           Operations overview
         </Link>
