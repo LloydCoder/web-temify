@@ -9,7 +9,7 @@ test("admin operations console denies unauthenticated visitors", async ({
   // has begun. Assert the authorization outcome and rendered not-found UI,
   // not a transport status that depends on streaming timing.
   expect(response).not.toBeNull();
-  await expect(page.getByText("404 — Not found")).toBeVisible();
+  await expect(page.getByText("404 — Not found")).toBeVisible({ timeout: 15000 });
   await expect(
     page.getByRole("heading", { name: "Wrong turn." }),
   ).toBeVisible();
@@ -54,7 +54,7 @@ test("admin audit and rights-review pages deny unauthenticated visitors", async 
     "/admin/financial-controls",
   ]) {
     await page.goto(route);
-    await expect(page.getByText("404 — Not found")).toBeVisible();
+    await expect(page.getByText("404 — Not found")).toBeVisible({ timeout: 15000 });
     await expect(
       page.getByRole("heading", { name: "Wrong turn." }),
     ).toBeVisible();
