@@ -1,14 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import V3PromptChips from "@/components/v3-prompt-chips";
 
 export default function V3AiBuilderPreview() {
   const [description, setDescription] = useState("");
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => setHydrated(true), []);
 
   return (
     <section>
-      <div className="ai-box reveal">
+      <div className="ai-box reveal" data-hydrated={hydrated}>
         <p className="eyebrow">AI-Powered</p>
         <h2
           className="section-title"
