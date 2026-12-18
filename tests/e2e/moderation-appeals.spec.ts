@@ -18,9 +18,9 @@ test("creator appeal center reveals no case data before sign-in", async ({
   ).toHaveCount(0);
 });
 
-test("creator appeal intake requires authentication after same-origin validation", async ({
-  page,
-}) => {
+test(
+  "creator appeal intake requires authentication after same-origin validation",
+  async ({ page }) => {
   await page.goto("http://localhost:3000/creator/moderation-appeals");
   const requestUrl = new URL("/api/moderation/appeals", page.url());
   const response = await page.request.post(requestUrl.toString(), {
@@ -42,9 +42,9 @@ test("creator appeal intake requires authentication after same-origin validation
   });
 });
 
-test("moderation and appeal administration pages deny unauthenticated visitors", async ({
-  page,
-}) => {
+test(
+  "moderation and appeal administration pages deny unauthenticated visitors",
+  async ({ page }) => {
   for (const route of ["/admin/moderation", "/admin/moderation-appeals"]) {
     await page.goto(route);
     await expect(page.getByText("404 — Not found")).toBeVisible();
@@ -59,9 +59,9 @@ test("moderation and appeal administration pages deny unauthenticated visitors",
   }
 });
 
-test("moderation takedown, appeal transition, and policy mutations deny unauthenticated visitors", async ({
-  page,
-}) => {
+test(
+  "moderation takedown, appeal transition, and policy mutations deny unauthenticated visitors",
+  async ({ page }) => {
   const requests = [
     {
       url: "/api/admin/moderation-cases/b5000000-0000-4000-8000-000000000005/takedown",
