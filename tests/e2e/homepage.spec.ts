@@ -1,6 +1,12 @@
 import { expect, test, type Page } from "@playwright/test";
 
 async function gotoHomepage(page: Page) {
+  page.on("pageerror", (error) => console.error("E2E_PAGE_ERROR", error.stack));
+  page.on("console", (message) => {
+    if (message.type() === "error") {
+      console.error("E2E_CONSOLE_ERROR", message.text());
+    }
+  });
   await page.goto("/");
   await expect(page.locator(".v3-app")).toHaveAttribute("data-hydrated", "true", { timeout: 15000 });
   await expect(page.locator(".mobile-menu-toggle")).toHaveAttribute("data-hydrated", "true", { timeout: 15000 });
