@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 async function gotoHomepage(page: Page) {
-  await gotoHomepage(page);
+  await page.goto("/");
   await expect(page.locator(".v3-app")).toHaveAttribute("data-hydrated", "true", { timeout: 15000 });
   await expect(page.locator(".mobile-menu-toggle")).toHaveAttribute("data-hydrated", "true", { timeout: 15000 });
   await expect(page.locator(".dir-tabs")).toHaveAttribute("data-hydrated", "true", { timeout: 15000 });
